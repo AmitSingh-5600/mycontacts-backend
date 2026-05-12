@@ -1,0 +1,42 @@
+//@des Get all contacts
+//@route GET /api/contacts
+//@access public
+const getContacts = (req, res) => {
+  res.json({ message: "Get all contacts" });
+};
+
+//@des Get specific contact
+//@route GET /api/contacts/:id
+//@access public
+const getContact = (req, res) => {
+  res.json({ message: `Get specific contact ${req.params.id}` });
+};
+
+//@des Create new contact
+//@route POST /api/contacts
+//@access public
+const createContact = (req, res) => {
+  res.json({ message: "create new contact" });
+};
+
+//@des Update specific contact
+//@route PUT /api/contacts/:id
+//@access public
+const updateContact = (req, res) => {
+  res.json({ message: `update specific contact ${req.params.id}` });
+};
+
+//@des Delete specific contact
+//@route DELETE /api/contacts/:id
+//@access public
+const deleteContact = (req, res) => {
+  res.json({ message: `delete specific contacts ${req.params.id}` });
+};
+
+module.exports = {
+  getContacts,
+  getContact,
+  createContact,
+  updateContact,
+  deleteContact,
+};
