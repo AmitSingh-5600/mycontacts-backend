@@ -1,0 +1,11 @@
+{
+  "name": "mycontacts-backend-api",
+  "version": "1.0.0",
+  "description": "A CRUD application for managing contacts",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Amit Singh Kushwaha",
+  "license": "MIT"
+}
