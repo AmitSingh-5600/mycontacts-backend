@@ -16,6 +16,12 @@ const getContact = (req, res) => {
 //@route POST /api/contacts
 //@access public
 const createContact = (req, res) => {
+  console.log("The body for of the Request is", req.body);
+  const { name, email, phone } = req.body;
+  if (!name || !email || !phone) {
+    res.status(400);
+    throw new Error("All fields are mendatory!");
+  }
   res.json({ message: "create new contact" });
 };
 
