@@ -1,14 +1,13 @@
 const express = require("express");
 const router = express.Router();
+const {
+  registerUser,
+  loginUser,
+  getUser,
+} = require("../controllers/userController");
 
-router.route("/register").post((req, res) => {
-  res.status(200).json({ message: "Register User" });
-});
-router.route("/login").post((req, res) => {
-  res.status(200).json({ message: "Login user after checking credentials" });
-});
-router.route("/current").get((req, res) => {
-  res.status(200).json({ message: "Get details of the current user" });
-});
+router.route("/register").post(registerUser);
+router.route("/login").post(loginUser);
+router.route("/current").get(getUser);
 
 module.exports = router;
